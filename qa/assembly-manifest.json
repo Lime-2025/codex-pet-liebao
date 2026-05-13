@@ -1,0 +1,975 @@
+{
+  "source": "C:\\Users\\10638\\Downloads\\ChatGPT Image 2026年5月13日 12_34_17.png",
+  "source_size": [
+    971,
+    1619
+  ],
+  "row_headers": [
+    [
+      0,
+      35
+    ],
+    [
+      188,
+      222
+    ],
+    [
+      372,
+      407
+    ],
+    [
+      556,
+      590
+    ],
+    [
+      742,
+      775
+    ],
+    [
+      932,
+      966
+    ],
+    [
+      1119,
+      1153
+    ],
+    [
+      1290,
+      1324
+    ],
+    [
+      1447,
+      1481
+    ]
+  ],
+  "column_lines": [
+    [
+      0,
+      1
+    ],
+    [
+      143,
+      144
+    ],
+    [
+      279,
+      279
+    ],
+    [
+      413,
+      414
+    ],
+    [
+      545,
+      546
+    ],
+    [
+      678,
+      679
+    ],
+    [
+      811,
+      811
+    ],
+    [
+      891,
+      891
+    ],
+    [
+      969,
+      970
+    ]
+  ],
+  "repair_min_alpha": 8500,
+  "swap_running_rows": true,
+  "rows": [
+    {
+      "state": "idle",
+      "row": 0,
+      "source_row": 0,
+      "used_frames": 6,
+      "cells": [
+        {
+          "col": 0,
+          "source_box": [
+            3,
+            37,
+            141,
+            186
+          ],
+          "alpha_pixels": 13765,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row00_idle_col00.png"
+        },
+        {
+          "col": 1,
+          "source_box": [
+            146,
+            37,
+            277,
+            186
+          ],
+          "alpha_pixels": 13525,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row00_idle_col01.png"
+        },
+        {
+          "col": 2,
+          "source_box": [
+            281,
+            37,
+            411,
+            186
+          ],
+          "alpha_pixels": 13334,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row00_idle_col02.png"
+        },
+        {
+          "col": 3,
+          "source_box": [
+            416,
+            37,
+            543,
+            186
+          ],
+          "alpha_pixels": 12243,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row00_idle_col03.png"
+        },
+        {
+          "col": 4,
+          "source_box": [
+            548,
+            37,
+            676,
+            186
+          ],
+          "alpha_pixels": 13433,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row00_idle_col04.png"
+        },
+        {
+          "col": 5,
+          "source_box": [
+            681,
+            37,
+            809,
+            186
+          ],
+          "alpha_pixels": 12963,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row00_idle_col05.png"
+        },
+        {
+          "col": 6,
+          "source_box": [
+            813,
+            37,
+            889,
+            186
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row00_idle_col06.png"
+        },
+        {
+          "col": 7,
+          "source_box": [
+            893,
+            37,
+            967,
+            186
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row00_idle_col07.png"
+        }
+      ]
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "source_row": 2,
+      "used_frames": 8,
+      "cells": [
+        {
+          "col": 0,
+          "source_box": [
+            3,
+            409,
+            141,
+            554
+          ],
+          "alpha_pixels": 12879,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row01_running-right_col00.png"
+        },
+        {
+          "col": 1,
+          "source_box": [
+            146,
+            409,
+            277,
+            554
+          ],
+          "alpha_pixels": 13860,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row01_running-right_col01.png"
+        },
+        {
+          "col": 2,
+          "source_box": [
+            281,
+            409,
+            411,
+            554
+          ],
+          "alpha_pixels": 14283,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row01_running-right_col02.png"
+        },
+        {
+          "col": 3,
+          "source_box": [
+            416,
+            409,
+            543,
+            554
+          ],
+          "alpha_pixels": 13675,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row01_running-right_col03.png"
+        },
+        {
+          "col": 4,
+          "source_box": [
+            548,
+            409,
+            676,
+            554
+          ],
+          "alpha_pixels": 13879,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row01_running-right_col04.png"
+        },
+        {
+          "col": 5,
+          "source_box": [
+            681,
+            409,
+            809,
+            554
+          ],
+          "alpha_pixels": 13973,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row01_running-right_col05.png"
+        },
+        {
+          "col": 6,
+          "source_box": [
+            813,
+            409,
+            889,
+            554
+          ],
+          "alpha_pixels": 6789,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row01_running-right_col06.png",
+          "repair": {
+            "repaired_from_col": 5,
+            "reason": "alpha_pixels 6789 below 8500"
+          }
+        },
+        {
+          "col": 7,
+          "source_box": [
+            893,
+            409,
+            967,
+            554
+          ],
+          "alpha_pixels": 5038,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row01_running-right_col07.png",
+          "repair": {
+            "repaired_from_col": 5,
+            "reason": "alpha_pixels 5038 below 8500"
+          }
+        }
+      ]
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "source_row": 1,
+      "used_frames": 8,
+      "cells": [
+        {
+          "col": 0,
+          "source_box": [
+            3,
+            224,
+            141,
+            370
+          ],
+          "alpha_pixels": 14183,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row02_running-left_col00.png"
+        },
+        {
+          "col": 1,
+          "source_box": [
+            146,
+            224,
+            277,
+            370
+          ],
+          "alpha_pixels": 11494,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row02_running-left_col01.png"
+        },
+        {
+          "col": 2,
+          "source_box": [
+            281,
+            224,
+            411,
+            370
+          ],
+          "alpha_pixels": 14123,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row02_running-left_col02.png"
+        },
+        {
+          "col": 3,
+          "source_box": [
+            416,
+            224,
+            543,
+            370
+          ],
+          "alpha_pixels": 12384,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row02_running-left_col03.png"
+        },
+        {
+          "col": 4,
+          "source_box": [
+            548,
+            224,
+            676,
+            370
+          ],
+          "alpha_pixels": 13595,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row02_running-left_col04.png"
+        },
+        {
+          "col": 5,
+          "source_box": [
+            681,
+            224,
+            809,
+            370
+          ],
+          "alpha_pixels": 12836,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row02_running-left_col05.png"
+        },
+        {
+          "col": 6,
+          "source_box": [
+            813,
+            224,
+            889,
+            370
+          ],
+          "alpha_pixels": 3562,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row02_running-left_col06.png",
+          "repair": {
+            "repaired_from_col": 5,
+            "reason": "alpha_pixels 3562 below 8500"
+          }
+        },
+        {
+          "col": 7,
+          "source_box": [
+            893,
+            224,
+            967,
+            370
+          ],
+          "alpha_pixels": 7180,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row02_running-left_col07.png",
+          "repair": {
+            "repaired_from_col": 5,
+            "reason": "alpha_pixels 7180 below 8500"
+          }
+        }
+      ]
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "source_row": 3,
+      "used_frames": 4,
+      "cells": [
+        {
+          "col": 0,
+          "source_box": [
+            3,
+            592,
+            141,
+            740
+          ],
+          "alpha_pixels": 14820,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row03_waving_col00.png"
+        },
+        {
+          "col": 1,
+          "source_box": [
+            146,
+            592,
+            277,
+            740
+          ],
+          "alpha_pixels": 14702,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row03_waving_col01.png"
+        },
+        {
+          "col": 2,
+          "source_box": [
+            281,
+            592,
+            411,
+            740
+          ],
+          "alpha_pixels": 13411,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row03_waving_col02.png"
+        },
+        {
+          "col": 3,
+          "source_box": [
+            416,
+            592,
+            543,
+            740
+          ],
+          "alpha_pixels": 14455,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row03_waving_col03.png"
+        },
+        {
+          "col": 4,
+          "source_box": [
+            548,
+            592,
+            676,
+            740
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row03_waving_col04.png"
+        },
+        {
+          "col": 5,
+          "source_box": [
+            681,
+            592,
+            809,
+            740
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row03_waving_col05.png"
+        },
+        {
+          "col": 6,
+          "source_box": [
+            813,
+            592,
+            889,
+            740
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row03_waving_col06.png"
+        },
+        {
+          "col": 7,
+          "source_box": [
+            893,
+            592,
+            967,
+            740
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row03_waving_col07.png"
+        }
+      ]
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "source_row": 4,
+      "used_frames": 5,
+      "cells": [
+        {
+          "col": 0,
+          "source_box": [
+            3,
+            777,
+            141,
+            930
+          ],
+          "alpha_pixels": 11508,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row04_jumping_col00.png"
+        },
+        {
+          "col": 1,
+          "source_box": [
+            146,
+            777,
+            277,
+            930
+          ],
+          "alpha_pixels": 10784,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row04_jumping_col01.png"
+        },
+        {
+          "col": 2,
+          "source_box": [
+            281,
+            777,
+            411,
+            930
+          ],
+          "alpha_pixels": 12035,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row04_jumping_col02.png"
+        },
+        {
+          "col": 3,
+          "source_box": [
+            416,
+            777,
+            543,
+            930
+          ],
+          "alpha_pixels": 12356,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row04_jumping_col03.png"
+        },
+        {
+          "col": 4,
+          "source_box": [
+            548,
+            777,
+            676,
+            930
+          ],
+          "alpha_pixels": 9193,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row04_jumping_col04.png"
+        },
+        {
+          "col": 5,
+          "source_box": [
+            681,
+            777,
+            809,
+            930
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row04_jumping_col05.png"
+        },
+        {
+          "col": 6,
+          "source_box": [
+            813,
+            777,
+            889,
+            930
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row04_jumping_col06.png"
+        },
+        {
+          "col": 7,
+          "source_box": [
+            893,
+            777,
+            967,
+            930
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row04_jumping_col07.png"
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "source_row": 5,
+      "used_frames": 8,
+      "cells": [
+        {
+          "col": 0,
+          "source_box": [
+            3,
+            968,
+            141,
+            1117
+          ],
+          "alpha_pixels": 13435,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row05_failed_col00.png"
+        },
+        {
+          "col": 1,
+          "source_box": [
+            146,
+            968,
+            277,
+            1117
+          ],
+          "alpha_pixels": 13637,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row05_failed_col01.png"
+        },
+        {
+          "col": 2,
+          "source_box": [
+            281,
+            968,
+            411,
+            1117
+          ],
+          "alpha_pixels": 11912,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row05_failed_col02.png"
+        },
+        {
+          "col": 3,
+          "source_box": [
+            416,
+            968,
+            543,
+            1117
+          ],
+          "alpha_pixels": 10558,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row05_failed_col03.png"
+        },
+        {
+          "col": 4,
+          "source_box": [
+            548,
+            968,
+            676,
+            1117
+          ],
+          "alpha_pixels": 13217,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row05_failed_col04.png"
+        },
+        {
+          "col": 5,
+          "source_box": [
+            681,
+            968,
+            809,
+            1117
+          ],
+          "alpha_pixels": 13233,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row05_failed_col05.png"
+        },
+        {
+          "col": 6,
+          "source_box": [
+            813,
+            968,
+            889,
+            1117
+          ],
+          "alpha_pixels": 6899,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row05_failed_col06.png",
+          "repair": {
+            "repaired_from_col": 5,
+            "reason": "alpha_pixels 6899 below 8500"
+          }
+        },
+        {
+          "col": 7,
+          "source_box": [
+            893,
+            968,
+            967,
+            1117
+          ],
+          "alpha_pixels": 5956,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row05_failed_col07.png",
+          "repair": {
+            "repaired_from_col": 5,
+            "reason": "alpha_pixels 5956 below 8500"
+          }
+        }
+      ]
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "source_row": 6,
+      "used_frames": 6,
+      "cells": [
+        {
+          "col": 0,
+          "source_box": [
+            3,
+            1155,
+            141,
+            1288
+          ],
+          "alpha_pixels": 11556,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row06_waiting_col00.png"
+        },
+        {
+          "col": 1,
+          "source_box": [
+            146,
+            1155,
+            277,
+            1288
+          ],
+          "alpha_pixels": 13716,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row06_waiting_col01.png"
+        },
+        {
+          "col": 2,
+          "source_box": [
+            281,
+            1155,
+            411,
+            1288
+          ],
+          "alpha_pixels": 13710,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row06_waiting_col02.png"
+        },
+        {
+          "col": 3,
+          "source_box": [
+            416,
+            1155,
+            543,
+            1288
+          ],
+          "alpha_pixels": 14356,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row06_waiting_col03.png"
+        },
+        {
+          "col": 4,
+          "source_box": [
+            548,
+            1155,
+            676,
+            1288
+          ],
+          "alpha_pixels": 12755,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row06_waiting_col04.png"
+        },
+        {
+          "col": 5,
+          "source_box": [
+            681,
+            1155,
+            809,
+            1288
+          ],
+          "alpha_pixels": 13932,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row06_waiting_col05.png"
+        },
+        {
+          "col": 6,
+          "source_box": [
+            813,
+            1155,
+            889,
+            1288
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row06_waiting_col06.png"
+        },
+        {
+          "col": 7,
+          "source_box": [
+            893,
+            1155,
+            967,
+            1288
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row06_waiting_col07.png"
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "source_row": 7,
+      "used_frames": 6,
+      "cells": [
+        {
+          "col": 0,
+          "source_box": [
+            3,
+            1326,
+            141,
+            1445
+          ],
+          "alpha_pixels": 11756,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row07_running_col00.png"
+        },
+        {
+          "col": 1,
+          "source_box": [
+            146,
+            1326,
+            277,
+            1445
+          ],
+          "alpha_pixels": 12895,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row07_running_col01.png"
+        },
+        {
+          "col": 2,
+          "source_box": [
+            281,
+            1326,
+            411,
+            1445
+          ],
+          "alpha_pixels": 12845,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row07_running_col02.png"
+        },
+        {
+          "col": 3,
+          "source_box": [
+            416,
+            1326,
+            543,
+            1445
+          ],
+          "alpha_pixels": 13462,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row07_running_col03.png"
+        },
+        {
+          "col": 4,
+          "source_box": [
+            548,
+            1326,
+            676,
+            1445
+          ],
+          "alpha_pixels": 13320,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row07_running_col04.png"
+        },
+        {
+          "col": 5,
+          "source_box": [
+            681,
+            1326,
+            809,
+            1445
+          ],
+          "alpha_pixels": 13219,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row07_running_col05.png"
+        },
+        {
+          "col": 6,
+          "source_box": [
+            813,
+            1326,
+            889,
+            1445
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row07_running_col06.png"
+        },
+        {
+          "col": 7,
+          "source_box": [
+            893,
+            1326,
+            967,
+            1445
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row07_running_col07.png"
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "source_row": 8,
+      "used_frames": 6,
+      "cells": [
+        {
+          "col": 0,
+          "source_box": [
+            3,
+            1483,
+            141,
+            1617
+          ],
+          "alpha_pixels": 13485,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row08_review_col00.png"
+        },
+        {
+          "col": 1,
+          "source_box": [
+            146,
+            1483,
+            277,
+            1617
+          ],
+          "alpha_pixels": 14700,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row08_review_col01.png"
+        },
+        {
+          "col": 2,
+          "source_box": [
+            281,
+            1483,
+            411,
+            1617
+          ],
+          "alpha_pixels": 14934,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row08_review_col02.png"
+        },
+        {
+          "col": 3,
+          "source_box": [
+            416,
+            1483,
+            543,
+            1617
+          ],
+          "alpha_pixels": 15617,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row08_review_col03.png"
+        },
+        {
+          "col": 4,
+          "source_box": [
+            548,
+            1483,
+            676,
+            1617
+          ],
+          "alpha_pixels": 15205,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row08_review_col04.png"
+        },
+        {
+          "col": 5,
+          "source_box": [
+            681,
+            1483,
+            809,
+            1617
+          ],
+          "alpha_pixels": 15084,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row08_review_col05.png"
+        },
+        {
+          "col": 6,
+          "source_box": [
+            813,
+            1483,
+            889,
+            1617
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row08_review_col06.png"
+        },
+        {
+          "col": 7,
+          "source_box": [
+            893,
+            1483,
+            967,
+            1617
+          ],
+          "alpha_pixels": 0,
+          "path": "C:\\Users\\10638\\Documents\\Codex\\2026-05-12\\1-2-codex-3-codex-chrome\\runs\\liebao\\from_new_v5\\cells\\row08_review_col07.png"
+        }
+      ]
+    }
+  ]
+}
